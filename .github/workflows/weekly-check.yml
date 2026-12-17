@@ -1,0 +1,34 @@
+name: Weekly list check
+on:
+  schedule:
+    - cron: '23 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      accept:
+        description: 'Accept the current state as the new baseline (after you looked at an alert)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the published lists
+        env:
+          BASE: https://raw.githubusercontent.com/${{ github.repository }}/lists
+        run: |
+          if [ "${{ inputs.accept }}" = "true" ]; then
+            python3 scripts/check.py --accept
+          else
+            python3 scripts/check.py
+          fi
+      - name: Save the new baseline
+        if: ${{ inputs.accept }}
+        run: |
+          git config user.name "addios-lists-bot"
+          git config user.email "noreply@users.noreply.github.com"
+          git add scripts/baseline.json
+          git commit -m "Accept current state as baseline" || echo "nothing to commit"
+          git push
