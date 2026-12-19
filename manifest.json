@@ -1,0 +1,138 @@
+{
+  "version": 1797700224,
+  "generated": "2026-12-19T17:10:24Z",
+  "files": {
+    "el-adservers-popup.txt": {
+      "sha256": "1de44b852013503c405d28e05e549e7f9b022dc7162d04933102bdfa4ce9f255",
+      "size": 58161
+    },
+    "el-adservers.txt": {
+      "sha256": "1de6da68017b3fb9216760ce917f0a6110300cdbbf8d8c82f3b1a9bf808ed44f",
+      "size": 1086415
+    },
+    "el-allowlist-general-hide.txt": {
+      "sha256": "353eec802ed0edea33e9230818afe166db90b0b962d0f03ba45f76251601586e",
+      "size": 15556
+    },
+    "el-allowlist.txt": {
+      "sha256": "b9d84c116b47cd35e5effcfe5ffb71cc9853b04f1ff10a6f73546deee1853f2f",
+      "size": 44712
+    },
+    "el-general-block-dimensions.txt": {
+      "sha256": "7ace812fc0cc8ae9080816970fe5f69c22989aaec154aa510428ac08dab21ca6",
+      "size": 2842
+    },
+    "el-general-block-popup.txt": {
+      "sha256": "7fc211fe028499c385c42c52fce8ab6e26b2621f26c10ac9389534db399d6784",
+      "size": 1974
+    },
+    "el-general-block.txt": {
+      "sha256": "cade18ebf7be4a0224910085fdc0a0dc003137c6c33ed463696422f59934720c",
+      "size": 31135
+    },
+    "el-general-hide.txt": {
+      "sha256": "2c61f95b23f9d91abaf98166a26a7a8f2c2296756b55cb3404a8e8c0ffb81ea6",
+      "size": 236768
+    },
+    "el-specific-block.txt": {
+      "sha256": "08a977799340bb6a772fcfd4fd76af6eed109988a0f4aa912f3b33a067ba8eee",
+      "size": 35244
+    },
+    "el-specific-hide.txt": {
+      "sha256": "8ae672c166e969bfafec5e7405ca164881b7311b20a3939da857d7fa5beb34a0",
+      "size": 447155
+    },
+    "el-thirdparty.txt": {
+      "sha256": "1b464fab562891f94f2ecf495093f61a7e977506bb6beef79eefa05856c6a0a7",
+      "size": 60646
+    },
+    "ep-general.txt": {
+      "sha256": "39a34e11bb72e09ec343df89ff70b14d98329c969891ce478c8b428aa1807e11",
+      "size": 60010
+    },
+    "ep-specific.txt": {
+      "sha256": "8514d88f6b66187719ae034582c0743c2517967d1550b7885926a859a3acb8b0",
+      "size": 79940
+    },
+    "ep-thirdparty.txt": {
+      "sha256": "f85446bacc23770481f934afd0ab29cab972c34af49f0c25887482656350b504",
+      "size": 102811
+    },
+    "ep-trackingservers.txt": {
+      "sha256": "df240b596ceb5833287704cfe455d047ffd2a09804ac82782e077e17c1b55fec",
+      "size": 1267
+    },
+    "filters-2020.txt": {
+      "sha256": "3259a1c02c010804204d5f6a25155673fb553fe4dffe17df708b597476259a48",
+      "size": 130241
+    },
+    "filters-2021.txt": {
+      "sha256": "71f283b179b35e95ae305f836e43151ea643a66c814803619874d54a05c32e23",
+      "size": 159561
+    },
+    "filters-2022.txt": {
+      "sha256": "57294f04e057cdce680da1548996e49115172f5b5d7d909a612e83d6d3820dce",
+      "size": 156676
+    },
+    "filters-2023.txt": {
+      "sha256": "012eb29ebf011c1552ee0f666b5402f436c24af2ded4cbf1e7d959b6c65d664f",
+      "size": 215166
+    },
+    "filters-2024.txt": {
+      "sha256": "43fe824e6bd7efc8393f203c7305a42126cabb216824f7c0315f73c6b66298a3",
+      "size": 230196
+    },
+    "filters-2025.txt": {
+      "sha256": "b8424413dec943b9400ec6a27e20d6e2231afb5ff082e769e189dd0c69eb9a6f",
+      "size": 170980
+    },
+    "filters-2026.txt": {
+      "sha256": "37d170f899b9f89368026d18563966553bfa8167f3f4a5da1bad92355c1ce3ab",
+      "size": 125198
+    },
+    "filters-general.txt": {
+      "sha256": "40a06d835f6b5a7bfe092372a87dfeb4ffcc3d3ab85be7a92eb64b9c4b3de264",
+      "size": 709546
+    },
+    "filters-mobile.txt": {
+      "sha256": "d47b240a3305d4ff5d401dbe13297cac4500cb60c4758b46e33cc118e6cbe81e",
+      "size": 20903
+    },
+    "resource-abuse.txt": {
+      "sha256": "1eb1cad657f4dea835f2ccbfaefeaf780b3b3bd218c271e12435fed3fe1a7d64",
+      "size": 9256
+    },
+    "ubo-annoyances-others.txt": {
+      "sha256": "706b4219accc717c54128dc2ca75522f983d9f2f0510400f621a2d423c699901",
+      "size": 408424
+    },
+    "ubo-badware.txt": {
+      "sha256": "584c6620fa2bbe604e24d791c854f35dd4f1850c3a2306f38ecb9209fa9ae10d",
+      "size": 267934
+    },
+    "ubo-filters.txt": {
+      "sha256": "56b1d9bca4b32ab6201cc2347e2992faeb6a172f5c0d86b0676b8e33378b1d56",
+      "size": 455117
+    },
+    "ubo-link-shorteners.txt": {
+      "sha256": "576a64264767e0e882f54d5c365db7ac7fbec7605e07f6a737190bdb383050bf",
+      "size": 125142
+    },
+    "ubo-privacy-removeparam.txt": {
+      "sha256": "feb11c21d57fc1a0451ecc5b12f84bb206fdb5364dc35440719706b17aae8df6",
+      "size": 182522
+    },
+    "ubo-privacy.txt": {
+      "sha256": "ffbbd1ef9d8bd2a4e03709066743071648dcf4a6c5b2e9b575509ef2bf9966ae",
+      "size": 186133
+    },
+    "ubo-quick-fixes.txt": {
+      "sha256": "e1f2dff6702af126ec96acee5996ae32c1c3fd5c0dd506c183e78ce2e8eacbb1",
+      "size": 100283
+    },
+    "ubo-unbreak.txt": {
+      "sha256": "2d63bbfc481a195c2254059a92a0ae1733a2996e329d8f5254e8a6de319f697a",
+      "size": 282275
+    }
+  }
+}
