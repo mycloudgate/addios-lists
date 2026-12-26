@@ -4,7 +4,7 @@
     {"name": "Cadena SER", "hosts": ["cadenaser.com"], "terms": ["cadena ser", "ser podcast"],
      "first": ["Hoy por Hoy", "La Ventana", "Hora 25", "El Larguero", "Carrusel Deportivo", "Nadie Sabe Nada", "A vivir que son dos días", "Las noticias de la SER", "Acontece que no es poco", "SER Historia", "El Faro", "Sastre y Maldonado"],
      "local": "^(radio |ser |cadena ser |hoy por hoy .|la ventana de |hora 14 .|a vivir (?!que)|ser deportivos)"},
-    {"name": "Onda Cero", "hosts": ["ondacero.es"], "terms": ["onda cero", "ondacero"],
+    {"name": "Onda Cero", "hosts": ["ondacero.es", "ondacero.com"], "terms": ["onda cero", "ondacero"],
      "first": ["Más de uno", "Julia en la onda", "La brújula", "Por fin", "Radioestadio noche", "Radioestadio", "La rosa de los vientos", "El colegio invisible", "Monólogo de Alsina", "La Cultureta", "Por fin no es lunes", "Las noticias en Onda Cero", "Gente viajera"],
      "local": "^(onda cero |más de uno .|onda deportiva)"},
     {"name": "LOS40", "hosts": ["los40.com"], "terms": ["los40", "los 40"],
