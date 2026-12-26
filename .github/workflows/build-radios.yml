@@ -1,0 +1,42 @@
+name: Build signed radios
+on:
+  schedule:
+    - cron: '41 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-radios
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find the programmes
+        id: build
+        env:
+          PODCAST_KEY: ${{ secrets.PODCAST_KEY }}
+          PODCAST_SECRET: ${{ secrets.PODCAST_SECRET }}
+          PUBLISHED: https://raw.githubusercontent.com/${{ github.repository }}/radios/radios.json
+        run: python3 scripts/radios.py
+      - name: Sign
+        if: steps.build.outputs.changed == 'true'
+        env:
+          SIGN_KEY: ${{ secrets.ADDIOS_SIGN_KEY }}
+        run: |
+          K="$(mktemp)"; trap 'rm -f "$K"' EXIT
+          chmod 600 "$K"; printf '%s\n' "$SIGN_KEY" > "$K"
+          openssl dgst -sha256 -sign "$K" -out out/radios.sig out/radios.json
+          openssl dgst -sha256 -verify public.pem -signature out/radios.sig out/radios.json
+      - name: Publish (single commit, no history)
+        if: steps.build.outputs.changed == 'true'
+        run: |
+          cd out
+          git init -q -b radios
+          git config user.name "addios-lists-bot"
+          git config user.email "noreply@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Signed radios $(date -u +%FT%TZ)"
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push -f origin radios
