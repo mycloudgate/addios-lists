@@ -1,0 +1,24 @@
+{
+  "_help": "hosts: the radio's website. first: programmes at the top, in this order. local: names that go at the end.",
+  "radios": [
+    {"name": "Cadena SER", "hosts": ["cadenaser.com"], "terms": ["cadena ser", "ser podcast"],
+     "first": ["Hoy por Hoy", "La Ventana", "Hora 25", "El Larguero", "Carrusel Deportivo", "Nadie Sabe Nada", "A vivir que son dos días", "Las noticias de la SER", "Acontece que no es poco", "SER Historia", "El Faro", "Sastre y Maldonado"],
+     "local": "^(radio |ser |cadena ser |hoy por hoy .|la ventana de |hora 14 .|a vivir (?!que)|ser deportivos)"},
+    {"name": "Onda Cero", "hosts": ["ondacero.es"], "terms": ["onda cero", "ondacero"],
+     "first": ["Más de uno", "Julia en la onda", "La brújula", "Por fin", "Radioestadio noche", "Radioestadio", "La rosa de los vientos", "El colegio invisible", "Monólogo de Alsina", "La Cultureta", "Por fin no es lunes", "Las noticias en Onda Cero", "Gente viajera"],
+     "local": "^(onda cero |más de uno .|onda deportiva)"},
+    {"name": "LOS40", "hosts": ["los40.com"], "terms": ["los40", "los 40"],
+     "first": ["Anda Ya", "Del 40 al 1", "Los mejores momentos de Anda Ya", "Morning Box", "Hoy en LOS40"], "local": ""},
+    {"name": "COPE", "hosts": ["cope.es"], "terms": ["cope", "cadena cope"],
+     "first": ["Herrera en COPE", "La Tarde", "La Linterna", "Tiempo de Juego", "El Partidazo de COPE", "Fin de Semana", "Mediodía COPE", "La Noche"],
+     "local": "^(cope |herrera en cope .|mediodía cope .|deportes cope )"},
+    {"name": "RNE", "hosts": ["rtve.es"], "terms": ["rne", "radio nacional de españa", "radio 3", "radio 5"],
+     "first": ["Las mañanas de RNE", "Mañana más", "Tarde lo que tarde", "24 horas", "No es un día cualquiera", "Documentos RNE", "El ojo crítico", "Espacio en blanco", "A hombros de gigantes"],
+     "local": "^(crónica de |informativo de |deportes .* rne)"},
+    {"name": "Cadena 100", "hosts": ["cadena100.es"], "terms": ["cadena 100"], "first": ["¡Buenos días, Javi y Mar!"], "local": ""},
+    {"name": "Europa FM", "hosts": ["europafm.com"], "terms": ["europa fm"], "first": ["Cuerpos especiales", "Me pones"], "local": ""},
+    {"name": "Rock FM", "hosts": ["rockfm.fm"], "terms": ["rock fm", "rockfm"], "first": ["El Pirata y su banda"], "local": ""},
+    {"name": "Kiss FM", "hosts": ["kissfm.es"], "terms": ["kiss fm"], "first": ["Las mañanas Kiss"], "local": ""},
+    {"name": "Cadena Dial", "hosts": ["cadenadial.com"], "terms": ["cadena dial"], "first": ["Atrévete"], "local": ""}
+  ]
+}
